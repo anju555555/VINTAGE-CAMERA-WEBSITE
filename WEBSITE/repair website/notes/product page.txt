@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Complete Responsive Hardware Repair Service Website Design</title>
+
+  <!-- font awesome cdn link  -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightgallery-js/1.4.0/css/lightgallery.min.css">
+
+  <!-- custom css file link  -->
+  <link rel="stylesheet" href="productpage.css">
+
+</head>
+
+<body>
+
+
+  <!-- header section starts  -->
+
+  <header class="header">
+
+
+    <nav class="navbar" style="height: 180px;">
+
+      <img src="images/logo1.png" class="image_logo" alt="logo" style="width: 220px;">
+
+      <a href="" class="logo"> <i> Retro camera</i></a>
+
+      <div class="links">
+        <a href="index.html">home</a>
+        <a href="productpage.html">Product</a>
+        <a href="historypage.html">History</a>
+        <a href="aboutus.html">about us</a>
+        <a href="repairpage.html">repair</a>
+        <a href="sign up page 2.html">Sign Up</a>
+      </div>
+
+      <div id="menu-btn" class="fa fa-bars"></div>
+
+    </nav>
+
+  </header>
+  <!-- header section end -->
+
+
+  <!-- photo section start-->
+  <html>
+  <header>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+      body,
+      html {
+        height: 100%;
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        background-image: url(images/homeimage.jpg);
+      background-repeat: no-repeat;
+      background-size: 1000vh;
+      }
+
+
+      .hero-image {
+        background-image: url("images/productimage.jpg");
+        margin-top: 40px;
+        margin-bottom: 20px;
+        height: 70%;
+        width: 90%;
+        border-style: solid;
+        background-position: left;
+        margin-left: 70px;
+
+        background-repeat: no-repeat;
+        background-size: cover;
+        position: relative;
+      }
+
+      .hero-text {
+        text-align: center;
+        position: absolute;
+        top: 70%;
+
+        left: 85%;
+        transform: translate(-50%, -50%);
+        color: rgba(0, 0, 0, 0.668);
+      }
+
+      .hero-text button {
+        border: black;
+        border-style: groove;
+        outline: 0;
+        display: inline-block;
+        padding: 10px 25px;
+        color: rgba(3, 3, 3, 0.958);
+        background-color: #c1e5e5;
+        text-align: center;
+        cursor: pointer;
+
+      }
+
+      .hero-text button:hover {
+        background-color: #bdec86;
+        color: rgb(0, 0, 0);
+      }
+    </style>
+  </header>
+
+
+  <div class="hero-image">
+    <div class="hero-text">
+      <h1 style="font-size:30px"> Simply the better camera you are looking for !!</h1>
+
+      <button>Shop now</button>
+    </div>
+  </div>
+
+
+  <!-- photo section end -->
+
+
+<!-- navbar section start -->
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .topnav {
+      overflow: hidden;
+      background-color: #020202;
+      margin-left: 69px;
+      margin-right: 69px;
+    }
+
+    .topnav a {
+      float: left;
+      display: block;
+      color: rgb(255, 252, 252);
+      text-align: center;
+      padding: 14px 16px;
+      text-decoration: none;
+      font-size: 17px;
+    }
+
+    .topnav a:hover {
+      background-color: #ddd;
+      color: black;
+    }
+
+    .topnav a.active {
+      background-color: #060606;
+      color: rgb(255, 255, 255);
+    }
+
+    .topnav .search-container {
+      float: right;
+    }
+
+    .topnav input[type=text] {
+      padding: 6px;
+      margin-top: 8px;
+      font-size: 17px;
+      border: none;
+    }
+
+    .topnav .search-container button {
+      float: right;
+      padding: 6px 10px;
+      margin-top: 8px;
+      margin-right: 16px;
+      background: #ddd;
+      font-size: 17px;
+      border: none;
+      cursor: pointer;
+    }
+
+    .topnav .search-container button:hover {
+      background: #97e4ea;
+    }
+
+    @media screen and (max-width: 600px) {
+      .topnav .search-container {
+        float: none;
+      }
+
+      .topnav a,
+      .topnav input[type=text],
+      .topnav .search-container button {
+        float: none;
+        display: block;
+        text-align: left;
+        width: 100%;
+        margin: 0;
+        padding: 14px;
+      }
+
+      .topnav input[type=text] {
+        border: 1px solid #7ab5df;
+        bottom: 50%;
+        position: relative;
+      }
+    }
+  </style>
+
+  <body>
+
+    <div class="topnav">
+      <a class="active" href="index.html">Home</a>
+      <a href="historypage.html">History</a>
+      <a href="repairpage.html">Repair</a>
+      <div class="search-container">
+        <form action="/action_page.php">
+          <input type="text" placeholder="Search.." name="search">
+          <button type="submit"><i class="fa fa-search"></i></button>
+        </form>
+      </div>
+    </div>
+
+    <!-- navbar section end -->
+
+
+    <!-- product details start -->
+
+    <section class="gallery" id="gallery">
+
+      <div class="product">
+        <div class="image">
+          <img src="images/canoncamera1.png" hight="200" width="490" alt="Left side photo">
+        </div>
+        <div class="info">
+          <h2>Canon AE-1 Program 35mm SLR Film Camera with Canon Prime Lens</h2>
+          <p class="features"><strong></strong></p>
+          <ul class="features-list">
+            <li>68x optical zoom with 130x Zoom Plus</li>
+            <li>76cm, 2.36 million dot OLED EVF</li>
+            <li>DIGIC 8 image processor</li>
+            <li>4K 30p movie recording</li>
+            <li>Wi-Fi/Bluetooth Low Energy Technology</li>
+          </ul>
+          <p class="price"><strong>$499</strong> </p>
+          <button class="buy-btn"><a href="undercontruction.html" >Buy Now</a></button>
+          <!--<button class="wishlist-btn"><a href="repairpage.html">Repair</a> </button>-->
+          
+        </div>
+      </div>
+
+
+      <div class="product">
+        <div class="image">
+          <img src="images/canoncamera2.png" height="350" width="490" alt="Left side photo">
+        </div>
+        <div class="info">
+          <h2>Canon Sure Shot 105 Zoom 35mm Film Camera Point and Shoot</h2>
+          <p class="features"><strong></strong></p>
+          <ul class="features-list">
+            <li>60x optical zoom with 140x Zoom Plus</li>
+            <li>99 cm, 3.36 million dot OLED EVF</li>
+            <li>DIGIC 8 image processor</li>
+            <li>4K 30p movie recording</li>
+            <li>Wi-Fi/Bluetooth Low Energy Technology</li>
+          </ul>
+          <p class="price"><strong>$134.99</strong> </p>
+          <button class="buy-btn"><a href="undercontruction.html" >Buy Now</a></button>
+         <!--<button class="wishlist-btn"><a href="repairpage.html">Repair</a> </button>-->
+        </div>
+      </div>
+
+      <div class="product">
+        <div class="image">
+          <img src="images/canoncamera3.png" height="350" width="490" alt="Left side photo">
+        </div>
+        <div class="info">
+          <h2>Canon Sure Shot Z115 35mm Film Camera Point and Shoot</h2>
+          <p class="features"><strong></strong></p>
+          <ul class="features-list">
+            <li>95x optical zoom with 10x Zoom Plus</li>
+            <li>45 cm, 2 million dot OLED EVF</li>
+            <li>DIGIC 8 image processor</li>
+            <li>4K 30p movie recording</li>
+            <li>Wi-Fi/Bluetooth Low Energy Technology</li>
+          </ul>
+          <p class="price"><strong>$123.50</strong> </p>
+          <button class="buy-btn"><a href="undercontruction.html" >Buy Now</a></button>
+         <!--<button class="wishlist-btn"><a href="repairpage.html">Repair</a> </button>-->
+        </div>
+      </div>
+
+      <div class="product">
+        <div class="image">
+          <img src="images/nikon1.png" width="490" height="350" left="50" alt="Left side photo">
+        </div>
+        <div class="info">
+          <h2>Nikon FG-20 35mm SLR Film Camera With Nikon E-Series 50mm F1.8</h2>
+          <p class="features"></p>
+          <ul class="features-list">
+            <li>55x optical zoom with 80x Zoom Plus</li>
+            <li>0.40 cm, 1 million dot OLED EVF</li>
+            <li>DIGIC 10 image processor</li>
+            <li>4K 40p movie recording</li>
+            <li>Wi-Fi/Bluetooth Low Energy Technology</li>
+          </ul>
+          <p class="price"><strong>$233</strong> </p>
+          <button class="buy-btn"><a href="undercontruction.html" >Buy Now</a></button>
+         <!-- <button class="wishlist-btn"><a href="repairpage.html">Repair</a>  </button>-->
+        </div>
+      </div>
+
+
+      <div class="product">
+        <div class="image">
+          <img src="images/nikon2.png" width="490" height="350" left="100px" alt="Left side photo">
+        </div>
+        <div class="info">
+          <h2>Nikon Lite Touch Zoom 120ED 35mm Film Camera Point and Shoot</h2>
+          <p class="features"></p>
+          <ul class="features-list">
+            <li>85x optical zoom with 30x Zoom Plus</li>
+            <li>0.99 cm, 1.5 million dot OLED EVF</li>
+            <li>DIGIC 9 image processor</li>
+            <li>4K 50p movie recording</li>
+            <li>Wi-Fi/Bluetooth Low Energy Technology</li>
+          </ul>
+          <p class="price"><strong>$133.89</strong></p>
+          <button class="buy-btn"><a href="undercontruction.html" >Buy Now</a></button>
+         <!-- <button class="wishlist-btn"><a href="repairpage.html">Repair</a>  </button>-->
+        </div>
+      </div>
+
+
+      <div class="product">
+        <div class="image">
+          <img src="images/nikon3.png" width="490" height="360" alt="Left side photo">
+        </div>
+        <div class="info">
+          <h2>Nikon FM2 35mm SLR Film Camera With Nikon series Macro 55mm F3.5 Lens</h2>
+          <p class="features"></p>
+          <ul class="features-list">
+            <li>95x optical zoom with 170x Zoom Plus</li>
+            <li>46 cm, 2 million dot OLED EVF</li>
+            <li>DIGIC 4 image processor</li>
+            <li>4K 90p movie recording</li>
+            <li>Wi-Fi/Bluetooth Low Energy Technology</li>
+          </ul>
+          <p class="price"><strong>$550</strong> </p>
+          <button class="buy-btn"><a href="undercontruction.html" >Buy Now</a></button>
+        <!-- <button class="wishlist-btn"><a href="repairpage.html">Repair</a>  </button>-->
+        </div>
+      </div>
+
+      <div class="product">
+        <div class="image">
+          <img src="images/olympus1.png" width="490" height="350" alt="Left side photo">
+        </div>
+        <div class="info">
+          <h2>Olympus OM40 Program Black 35mm SLR Film Camera with Olympus Prime Lens </h2>
+          <p class="features"></p>
+          <ul class="features-list">
+            <li>35x optical zoom with 170x Zoom Plus</li>
+            <li>78.00 cm, 6 million dot OLED EVF</li>
+            <li>DIGIC 6 image processor</li>
+            <li>4K 60p movie recording</li>
+            <li>Wi-Fi/Bluetooth Low Energy Technology</li>
+          </ul>
+          <p class="price"><strong>$376</strong> </p>
+          <button class="buy-btn"><a href="undercontruction.html" >Buy Now</a></button>
+         <!-- <button class="wishlist-btn"><a href="repairpage.html">Repair</a>  </button>-->
+        </div>
+      </div>
+
+
+      <div class="product">
+        <div class="image">
+          <img src="images/olympus2.png" width="490" height="350" alt="Left side photo">
+        </div>
+        <div class="info">
+          <h2>Olympus OM 35mm SLR Camera with Original Olympus Prime Lens</h2>
+          <p class="features"></p>
+          <ul class="features-list">
+            <li>63x optical zoom with 170x Zoom Plus</li> 
+            <li>0.88 cm, 2.36 million dot OLED EVF</li>
+            <li>DIGIC 7 image processor</li>
+            <li>4K 40p movie recording</li>
+            <li>Wi-Fi/Bluetooth Low Energy Technology</li>
+          </ul>
+          <p class="price"><strong>$240</strong> </p>
+          <button class="buy-btn"><a href="undercontruction.html" >Buy Now</a></button>
+        <!-- <button class="wishlist-btn"><a href="repairpage.html">Repair</a>  </button> -->
+        </div>
+      </div>
+
+
+      <div class="product">
+        <div class="image">
+          <img src="images/olympus3.png" width="490" height="350" left="100px" alt="Left side photo">
+        </div>
+        <div class="info">
+          <h2>Olympus Trip 35 Black Point and Shoot 35mm Film Camera</h2>
+          <p class="features"></p>
+          <ul class="features-list">
+            <li>65x optical zoom with 130x Zoom Plus</li>
+            <li>1.89 cm, 6 million dot OLED EVF</li>
+            <li>DIGIC 7 image processor</li>
+            <li>4K 50p movie recording</li>
+            <li>Wi-Fi/Bluetooth Low Energy Technology</li>
+          </ul>
+          <p class="price"><strong>$219</strong> </p>
+          <button class="buy-btn"><a href="undercontruction.html" >Buy Now</a></button>
+        <!--  <button class="wishlist-btn"><a href="repairpage.html">Repair</a>  </button> -->
+        </div>
+      </div>
+
+
+  </body>
+
+  </html>
+  </section>
+
+  <!-- product details end -->
+
+  <!-- CSS section start-->
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    /* body {
+      background-image: url(signupimage\ \(5\).jpg);
+      background-repeat: no-repeat;
+      background-size: cover;
+    } */
+    .productss {
+      padding: 10px 10px 10px 100px;
+      display: flex;
+      align-items: center;
+    }
+
+
+    .img {
+      padding-left: 200px;
+      padding: 25px 50px;
+      flex: 0.5;
+    }
+
+
+    .image img {
+      max-width: 100%;
+    }
+
+    .info {
+      flex: 0.5;
+      padding: 0px 10px;
+    }
+
+    .info h2 {
+      font-size: 28px;
+      padding: 0px;
+      margin: 0;
+    }
+
+    .features-list {
+      list-style: none;
+      padding: 0;
+    }
+
+    .features-list li {
+      margin-bottom: 10px;
+    }
+
+    .price {
+      font-size: 24px;
+      margin: 20px 0;
+    }
+
+    .price del {
+      color: gray;
+      margin-right: 10px;
+    }
+
+    
+   
+    .buy-btn, 
+    .wishlist-btn {
+      background-color: #1e5165;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-right: 10px;
+    }
+
+    .buy-btn a{color: white;}
+
+    .buy-btn:hover,
+    .wishlist-btn:hover {
+      background-color: #3fbabc;
+    }
+  </style>
+  <!-- CSS section end -->
+
+
+  <!-- footer section starts  -->
+
+  <section class="footer">
+
+    <div class="box-container">
+
+      <div class="box">
+        <h3>quick links</h3>
+        <a class="link" href="historypage.html"> <i class="fas fa-angle-right"></i> history</a>
+        <a class="link" href="aboutus.html"> <i class="fas fa-angle-right"></i> about us</a>
+        <a class="link" href="repairpage.html"> <i class="fas fa-angle-right"></i> repair</a>
+        <a class="link" href="productpage.html"> <i class="fas fa-angle-right"></i> product</a>
+        <a class="link" href="sign up page 2.html"> <i class="fas fa-angle-right"></i> sign up</a>
+      </div>
+
+      <div class="box">
+        <h3>opening hours</h3>
+        <p> <span>monday :</span> 10:00am </p>
+        <p> <span>tuesday :</span> 11:00am </p>
+        <p> <span>wednesday :</span> 10:00am </p>
+        <p> <span>thursday :</span> 10:00am </p>
+        <p> <span>friday :</span> 12:00am </p>
+        <p> <span>saturday :</span> 10:00am </p>
+        <p> <span>sunday :</span> closed </p>
+      </div>
+
+      <div class="box">
+        <h3>contact info</h3>
+        <a href="#" class="link"> <i class="fas fa-phone"></i> +123-456-7890 </a>
+        <a href="#" class="link"> <i class="fas fa-phone"></i> +111-222-3333 </a>
+        <a href="#" class="link"> <i class="fas fa-envelope"></i> shaikhanas@gmail.com </a>
+        <a href="#" class="link"> <i class="fas fa-map"></i> mumbai, india - 400104 </a>
+      </div>
+
+      <div class="box">
+        <h3>newsletter</h3>
+        <p>subscribe for latest updates</p>
+        <form action="">
+          <input type="email" name="" placeholder="enter your email" id="" class="email">
+          <input type="submit" value="subscribe" class="btn">
+        </form>
+        <div class="share">
+          <a href="#" class="fab fa-facebook-f"></a>
+          <a href="#" class="fab fa-twitter"></a>
+          <a href="#" class="fab fa-instagram"></a>
+          <a href="#" class="fab fa-linkedin"></a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="credit"> created by <span>mr. web designer</span> | Under contruction | </div>
+
+  </section>
+
+  <!-- footer section ends -->

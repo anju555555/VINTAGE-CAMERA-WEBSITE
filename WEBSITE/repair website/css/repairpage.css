@@ -1,0 +1,325 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600&display=swap");
+* {
+  font-family: 'Montserrat', sans-serif;
+  margin: 0;
+  padding: 0;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+  outline: none;
+  border: none;
+  text-decoration: none;
+  -webkit-transition: all .2s linear;
+  transition: all .2s linear;
+}
+
+html {
+  font-size: 62.5%;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+  scroll-padding-top: 6rem;
+}
+
+
+html::-webkit-scrollbar {
+  width: 1rem;
+}
+
+html::-webkit-scrollbar-track {
+  background: #fff;
+}
+
+html::-webkit-scrollbar-thumb {
+  background: #2597f4;
+  border-radius: 5rem;
+}
+
+section {
+  padding: 4rem 10%;
+}
+
+/* header section start */
+
+.heading {
+  text-align: center;
+  margin-bottom: 3rem;
+
+  font-size: 3rem;
+  text-transform: capitalize;
+  color: rgb(0, 0, 0);
+
+}
+
+.heading span {
+  color: #1c1d1e;
+}
+
+
+.header{
+  margin-top: -100px;
+  padding-bottom: 0%;
+  
+
+}
+
+.header .navbar {
+  padding: 1rem 10%; 
+   margin-top: -30px;
+  
+
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  background: #96e6de53;
+  border-bottom: 0.2rem solid rgb(0, 0, 0);
+  position: relative;
+  z-index: 1000;
+  
+}
+
+.header .navbar.active {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  border-bottom:none;
+  -webkit-box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+}
+
+.header .navbar .image_logo{
+  margin-left: -170px;
+  margin-bottom: -100px;
+ 
+}
+
+
+.header .navbar .image_logo{
+  max-width:100%;
+  max-height:150%;
+}
+
+.header .navbar .logo {
+  font-family:'Courier New', Courier, monospace;
+  text-shadow: 3px 3px 3px #eed5c4;
+  font-size: 3.5rem;
+  color: #334;
+  font-weight:800;
+  margin-left: -410px;
+  margin-bottom: -130px;
+}
+
+.header .navbar .links a {
+  margin-left: 2rem;
+  font-size: 2rem;
+  text-transform:capitalize;
+  color: rgb(10, 10, 10);
+  font-family:cursive;
+  text-decoration-style: solid;
+
+}
+
+.header .navbar .links {
+  margin-left: 2rem;
+  font-size: 2rem;
+  text-transform:capitalize;
+  color: rgb(10, 10, 10);
+  font-family:cursive;
+  text-decoration-style: solid;
+
+  margin-top: 100px;
+
+}
+
+
+.header .navbar .links a:hover{
+  color: #090a0a;
+  background-color: lightskyblue;
+  border-radius: 10px;
+
+}
+
+.header #menu-btn {
+  font-size: 3rem;
+  cursor: pointer;
+  color: rgb(0, 0, 0);
+  display: none;
+}
+
+/* header section end */
+
+
+.services {
+  background: #f5f5f5;
+  background-image: url(images/serviceimage.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.services .box-container {
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-columns: (minmax(30rem, 1fr))[auto-fit];
+      grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+  gap: 2rem;
+}
+
+.services .box-container .box {
+  text-align: center;
+  background: #fff;
+  border: 0.2rem solid #334;
+  -webkit-box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+          box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+  padding: 3rem 2rem;
+}
+
+.services .box-container .box:hover {
+  background: #334;
+}
+
+.services .box-container .box:hover h3 {
+  color: #fff;
+}
+
+.services .box-container .box:hover p {
+  color: #fff;
+}
+
+.services .box-container .box img {
+  height: 25rem;
+  margin-bottom: .5rem;
+}
+
+.services .box-container .box h3 {
+  font-size: 2rem;
+  text-transform: capitalize;
+  color: #334;
+  padding: 1rem 0;
+}
+
+.services .box-container .box p {
+  font-size: 1.5rem;
+  line-height: 2;
+  color: #777;
+}
+
+/* service section end */
+
+
+/* footer section start */
+
+      .footer {
+        background: #3f403f62;
+      }
+      
+      .footer .box-container {
+        display: -ms-grid;
+        display: grid;
+        -ms-grid-columns: (minmax(25rem, 1fr))[auto-fit];
+            grid-template-columns: repeat(auto-fit, minmax(25rem, 1fr));
+        gap: 2rem;
+      }
+      
+      .footer .box-container .box h3 {
+        font-size: 2.2rem;
+        text-transform: capitalize;
+        color: rgb(38, 38, 49);
+        padding: 1rem 0;
+      }
+      
+      .footer .box-container .box .link {
+        display: block;
+        padding: .5rem 0;
+        font-size: 2rem;
+        line-height: 2;
+        color: #000000;
+      }
+      
+      .footer .box-container .box .link i {
+        padding-right: .5rem;
+        color: #8f0950;
+      }
+      
+      .footer .box-container .box .link:hover {
+        color:   #8f0950;
+      }
+      
+      .footer .box-container .box .link:hover i {
+        padding-right: 2rem;
+      }
+      
+      .footer .box-container .box p {
+        padding: .4rem 0;
+        font-size: 2rem;
+        line-height: 2rem;
+        color: #000000;
+        
+      }
+      
+      .footer .box-container .box p span {
+        color:  #8f0950;
+      }
+      
+      .footer .box-container .box .email {
+        width: 100%;
+        border: 0.2rem solid rgb(0, 0, 0);
+        padding: 1.6rem 1.4rem;
+        font-size: 1.6rem;
+        color: #000000;
+        margin: 1rem 0;
+      }
+      
+      .footer .box-container .box .share {
+        margin-top: 2rem;
+      }
+      
+      .footer .box-container .box .share a {
+        height: 4.5rem;
+        width: 4.5rem;
+        line-height: 4.5rem;
+        font-size: 1.7rem;
+        background: rgb(0, 0, 0);
+        color: #fff;
+        margin-right: .3rem;
+        text-align: center;
+      }
+      
+      .footer .box-container .box .share a:hover {
+        background: #000000;
+      }
+      
+      .footer .credit {
+        font-size: 2rem;
+        text-transform: capitalize;
+        color: rgb(0, 0, 0);
+        margin-top: 3rem;
+        padding-top: 3rem;
+        border-top: 0.2rem solid rgb(9, 9, 9);
+        text-align: center;
+      }
+      
+      .footer .credit span {
+        color:  #8f0950;
+      }
+
+      
+   
+      /* footer section end -->
+      
+      
+      
+
+
+
+
+
+
+
+
+

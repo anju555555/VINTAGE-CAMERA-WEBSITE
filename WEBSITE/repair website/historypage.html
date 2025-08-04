@@ -1,0 +1,651 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta http-equiv="X-UA-Compatible" content="IE=edge">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+   <!-- font awesome cdn link  -->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightgallery-js/1.4.0/css/lightgallery.min.css">
+
+<!-- header section starts  -->
+
+<header class="header">
+
+    <nav class="navbar" style="height: 180px">
+ 
+       <img src="images/logo1.png" class="image_logo" alt="logo" style="width: 220px;">
+       <a href="" class="logo"> <i> Retro camera</i></a>
+ 
+       <div class="links">
+        <a href="homepage.html">home</a>
+        <a href="productpage.html">Product</a>
+        <a href="historypage.html">History</a>
+        <a href="aboutus.html">about us</a>
+        <a href="repairpage.html">repair</a>
+        <a href="signuppage.html">Sign Up</a>
+ 
+       </div>
+       
+       <div id="menu-btn" class="fa fa-bars"></div>
+ 
+    </nav>
+  </header>
+ 
+ <!-- header section ends -->
+
+
+ <!-- table start -->
+
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+   <style>
+  
+  table  {
+    border-collapse:separate;
+    border-spacing: 0;
+    width: 70%;
+    height: 60%;
+    justify-content: center;
+    margin-bottom: 50%;
+    border: 2px solid #000000;
+    margin-top:5%;
+    
+  }
+
+  body {
+    background-image: url(images/homeimage.jpg);
+    background-repeat: no-repeat;
+    background-size: 2000px;
+  }
+   
+  table{
+   margin-left: 15%;
+   margin-bottom: 20%;
+  }
+
+  th, td {
+    text-align: center;
+    padding: 30px;
+    color: #000000;
+    font-size: medium;
+  }
+  
+  th:first-child, td:first-child {
+    text-align: left;
+    left: 80px;
+  }
+  
+  tr:nth-child(even) {
+    background-color: #54b8eb82
+  }
+
+  tr:hover {background-color: #295979a5;}
+  
+  .fa-check {
+    color: green;
+    font-size: medium;
+  }
+
+  .fa-remove {
+    color: red;
+    font-size: medium;
+  }
+  
+</style>
+
+  <table>
+    <tr>
+      <th style="width:100%">Features</th>
+      <th>Out stock</th>
+      <th>In stock</th>
+    </tr>
+    <tr>
+      <td> Nikon Camera </td>
+      <td><i class="fa fa-remove"></i></td>
+      <td><i class="fa fa-check"></i></td>
+    </tr>
+    <tr>
+      <td> Canon Camera </td>
+      <td><i class="fa fa-check"></i></td>
+      <td><i class="fa fa-check"></i></td>
+    </tr>
+    <tr>
+      <td> Olympus Camera </td>
+      <td><i class="fa fa-check"></i></td>
+      <td><i class="fa fa-check"></i></td>
+    </tr>
+    <tr>
+      <td>  SLR Camera </td>
+      <td><i class="fa fa-remove"></i></td>
+      <td><i class="fa fa-check"></i></td>
+    </tr>
+    <tr>
+      <td> Camera Lenses </td>
+      <td><i class="fa fa-check"></i></td>
+      <td><i class="fa fa-check"></i></td>
+    </tr>
+   
+    
+  </table>
+  
+</body>
+</html>
+  
+<!-- table end -->
+
+
+<!-- header section start -->
+
+<style>
+ @import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600&display=swap");
+* {
+  font-family: 'Montserrat', sans-serif;
+  margin: 0;
+  padding: 0;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+  outline: none;
+  border: none;
+  text-decoration: none;
+  -webkit-transition: all .2s linear;
+  transition: all .2s linear;
+}
+
+html {
+  font-size: 62.5%;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+  scroll-padding-top: 6rem;
+}
+
+
+html::-webkit-scrollbar {
+  width: 1rem;
+}
+
+html::-webkit-scrollbar-track {
+  background: #fff;
+}
+
+html::-webkit-scrollbar-thumb {
+  background: #2597f4;
+  border-radius: 5rem;
+}
+
+section {
+  padding: 4rem 10%;
+}
+
+  .header{
+    margin-top: -100px;
+    padding-bottom: 0%;
+
+  }
+  
+  .header .navbar {
+    padding: 1rem 10%; 
+     margin-top: -20px;
+    margin-bottom: -10px;
+  
+  
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+    background: #96e6de53;
+    border-bottom: 0.2rem solid rgb(0, 0, 0);
+    position: relative;
+    z-index: 1000;
+    
+  }
+  
+  .header .navbar.active {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    border-bottom:none;
+    -webkit-box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+  }
+  
+  .header .navbar .image_logo{
+    margin-left: -180px;
+    margin-bottom: -100px;
+  }
+  .header .navbar .image_logo{
+    max-width:150%;
+    max-height:150%;
+  }
+  
+  .header .navbar .logo {
+    font-family:monospace;
+    text-shadow: 3px 3px 3px #eed5c4;
+    font-size: 3.5rem;
+   /* text-transform:uppercase;*/
+    color: #334;
+    font-weight:800;
+    margin-left: -410px;
+    margin-bottom: -130px;
+  }
+  
+  .header .navbar .links a {
+    margin-left: 2rem;
+    font-size: 2rem;
+    text-transform:capitalize;
+    color: rgb(10, 10, 10);
+    font-family:cursive;
+    text-decoration-style: solid;
+  
+  }
+  
+  .header .navbar .links {
+    margin-left: 2rem;
+    font-size: 2rem;
+    text-transform:capitalize;
+    color: rgb(10, 10, 10);
+    font-family:cursive;
+    text-decoration-style: solid;
+  
+    margin-top: 100px;
+  
+  }
+  
+  .header .navbar .links a:hover{
+    color: #090a0a;
+    background-color: lightskyblue;
+    border-radius: 10px;
+  
+  }
+  
+  .header #menu-btn {
+    font-size: 3rem;
+    cursor: pointer;
+    color: rgb(0, 0, 0);
+    display: none;
+  }
+
+</style>
+  
+  <!-- header section end -->
+  
+
+<!-- information section start -->
+
+
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+* {
+  box-sizing: border-box;
+  border: #000000;
+}
+
+body {
+  background-color: #4e74c6;
+  font-family: Helvetica, sans-serif;
+
+}
+
+/* The actual timeline (the vertical ruler) */
+.timeline {
+  position: relative;
+  max-width: 1200px;
+  margin: 0 auto;
+  margin-top: -15%;
+  margin-bottom: 
+}
+
+/* The actual timeline (the vertical ruler) */
+.timeline::after {
+  content: '';
+  position: absolute;
+  width: 6px;
+  background-color: rgb(157, 211, 223);
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  margin-left: -3px;
+}
+
+.container:hover{
+  transform:scale(1.1);
+}
+
+/* Container around content */
+.container {
+  padding: 10px 40px;
+  position: relative;
+  background-color: inherit;
+  width: 50%;
+  font-size: medium;
+  border: #000000;
+}
+
+/* The circles on the timeline */
+.container::after {
+  content: '';
+  position: absolute;
+  width: 25px;
+  height: 25px;
+  right: -17px;
+  background-color: rgb(6, 14, 72);
+  border: 4px solid #FF9F55;
+  top: 15px;
+  border-radius: 50%;
+  z-index: 1;
+}
+
+/* Place the container to the left */
+.left {
+  left: 0;
+}
+
+/* Place the container to the right */
+.right {
+  left: 50%;
+}
+
+/* Add arrows to the left container (pointing right) */
+.left::before {
+  content: " ";
+  height: 0;
+  position: absolute;
+  top: 22px;
+  width: 0;
+  z-index: 1;
+  right: 30px;
+  border: medium solid rgb(5, 5, 5);
+  border-width: 10px 0 10px 10px;
+  border-color: transparent transparent transparent rgb(18, 17, 17);
+}
+
+/* Add arrows to the right container (pointing left) */
+.right::before {
+  content: " ";
+  height: 0;
+  position: absolute;
+  top: 22px;
+  width: 0;
+  z-index: 1;
+  left: 30px;
+  border: medium solid rgb(8, 8, 8);
+  border-width: 10px 10px 10px 0;
+  border-color: transparent rgb(19, 19, 19) transparent transparent;
+}
+
+/* Fix the circle for containers on the right side */
+.right::after {
+  left: -16px;
+}
+
+/* The actual content */
+.content {
+  padding: 20px 30px;
+  background-color: rgba(182, 132, 242, 0.34);
+  position: relative;
+  border-radius: 6px;
+}
+
+/* Media queries - Responsive timeline on screens less than 600px wide */
+@media screen and (max-width: 600px) {
+  /* Place the timelime to the left */
+  .timeline::after {
+  left: 31px;
+  }
+  
+  /* Full-width containers */
+  .container {
+  width: 100%;
+  padding-left: 70px;
+  padding-right: 25px;
+  }
+  
+  /* Make sure that all arrows are pointing leftwards */
+  .container::before {
+  left: 60px;
+  border: medium solid rgb(18, 18, 18);
+  border-width: 10px 10px 10px 0;
+  border-color: transparent rgb(1, 1, 1) transparent transparent;
+  }
+
+  /* Make sure all circles are at the same spot */
+  .left::after, .right::after {
+  left: 15px;
+  }
+  
+  /* Make all right containers behave like the left ones */
+  .right {
+  left: 0%;
+
+  
+  }
+}
+</style>
+</head>
+<body>
+    
+<div class="timeline">
+  <div class="container left">
+    <div class="content">
+      <h2>In 1890 Camera History</h2>
+      <br>
+      <p> the English scientist William Henry Fox Talbot independently invented a process to capture camera images using silver salts.
+         Although dismayed that Daguerre had beaten him to the announcement of photography, he submitted on 31 January 1839, a pamphlet to the Royal Institution entitled Some Account of the Art of Photogenic Drawing. </p>
+    </div>
+  </div>
+  <div class="container right">
+    <div class="content">
+      <h2>In 1893 History</h2>
+      <br>
+      <p>  Giroux signed a contract with Daguerre and Isidore Niépce to produce the cameras in France, with each device and accessories costing 400 francs. The camera was a double-box design, with a landscape lens 
+        fitted to the outer box, and a holder for a ground glass focusing screen and image plate on the inner box.</p>
+    </div>
+  </div>
+  <div class="container left">
+    <div class="content">
+      <h2>In 1843 history of lenses</h2>
+      <br>
+      <p> Chevalier's camera had a hinged bed, allowing for half of the bed to fold onto the back of the nested box. In addition to having increased portability, the camera had a faster lens,
+         bringing exposure times down to 3 minutes, and a prism at the front of the lens, which allowed the image to be laterally correct.</p>
+    </div>
+  </div>
+  <div class="container right">
+    <div class="content">
+      <h2>In 1889 history of Lens</h2>
+      <br>
+      <p>The distinguishing characteristic of the Voigtländer camera was its use of a lens designed by Joseph Petzval.The Petzval lens was nearly 30 times faster than any other lens of the period,
+         and was the first to be made specifically for portraiture. Its design was the most widely used for portraits until Carl Zeiss introduced the anastigmat lens in 1889.</p>
+    </div>
+  </div>
+  <div class="container left">
+    <div class="content">
+      <h2>In 1891 history</h2>
+      <br>
+      <p> Within a decade of being introduced in America, 3 general forms of camera were in popular use: the American- or chamfered-box camera, the Robert's-type camera or "Boston box", and the Lewis-type camera.
+         The American-box camera had beveled edges at the front and rear, and an opening in the rear where the formed image could be viewed on ground glass.</p>
+    </div>
+  </div>
+  <div class="container right">
+    <div class="content">
+      <h2> In 19th century </h2>
+      <br>
+      <p> The Kodak came pre-loaded with enough film for 100 exposures and needed to be sent back to the factory for processing and reloading when the roll was finished.
+         By the end of the 19th century Eastman had expanded his lineup to several models including both box and folding cameras.</p>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
+
+<!-- information section end -->
+
+
+<!-- footer section starts  -->
+
+<section class="footer">
+
+    <div class="box-container">
+
+      <div class="box">
+        <h3>quick links</h3>
+        <a class="link" href="homepage.html"> <i class="fas fa-angle-right"></i> home</a>
+        <a class="link" href="aboutus.html"> <i class="fas fa-angle-right"></i> about us</a>
+        <a class="link" href="repairpage.html"> <i class="fas fa-angle-right"></i> repair</a>
+        <a class="link" href="productpage.html"> <i class="fas fa-angle-right"></i> product</a>
+        <a class="link" href="signuppage.html"> <i class="fas fa-angle-right"></i> sign up</a>
+      </div>
+
+      <div class="box">
+        <h3>opening hours</h3>
+        <p> <span>monday :</span> 10:00am </p>
+        <p> <span>tuesday :</span> 11:00am </p>
+        <p> <span>wednesday :</span> 10:00am </p>
+        <p> <span>thursday :</span> 10:00am </p>
+        <p> <span>friday :</span> 12:00am </p>
+        <p> <span>saturday :</span> 10:00am </p>
+        <p> <span>sunday :</span> closed </p>
+      </div>
+
+      <div class="box">
+        <h3>contact info</h3>
+        <a href="#" class="link"> <i class="fas fa-phone"></i> +123-456-7890 </a>
+        <a href="#" class="link"> <i class="fas fa-phone"></i> +111-222-3333 </a>
+        <a href="#" class="link"> <i class="fas fa-envelope"></i> shaikhanas@gmail.com </a>
+        <a href="#" class="link"> <i class="fas fa-map"></i> mumbai, india - 400104 </a>
+      </div>
+
+      <div class="box">
+        <h3>newsletter</h3>
+        <p>subscribe for latest updates</p>
+        <form action="">
+          <input type="email" name="" placeholder="enter your email" id="" class="email">
+          <input type="submit" value="subscribe" class="btn">
+        </form>
+        <div class="share">
+          <a href="#" class="fab fa-facebook-f"></a>
+          <a href="#" class="fab fa-twitter"></a>
+          <a href="#" class="fab fa-instagram"></a>
+          <a href="#" class="fab fa-linkedin"></a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="credit"> created by <span>mr. web designer</span> | Under contruction | </div>
+
+  </section>
+
+  <!-- footer section ends -->
+
+  
+  <!-- footer section start -->
+<style>
+
+  .footer {
+    background: #3f403f62;
+  }
+  
+  .footer .box-container {
+    display: -ms-grid;
+    display: grid;
+    -ms-grid-columns: (minmax(25rem, 1fr))[auto-fit];
+        grid-template-columns: repeat(auto-fit, minmax(25rem, 1fr));
+    gap: 2rem;
+  }
+  
+  .footer .box-container .box h3 {
+    font-size: 2.2rem;
+    text-transform: capitalize;
+    color: rgb(38, 38, 49);
+    padding: 1rem 0;
+  }
+  
+  .footer .box-container .box .link {
+    display: block;
+    padding: .5rem 0;
+    font-size: 2rem;
+    line-height: 2;
+    color: #000000;
+  }
+  
+  .footer .box-container .box .link i {
+    padding-right: .5rem;
+    color: #8f0950;
+  }
+  
+  .footer .box-container .box .link:hover {
+    color:   #8f0950;
+  }
+  
+  .footer .box-container .box .link:hover i {
+    padding-right: 2rem;
+  }
+  
+  .footer .box-container .box p {
+    padding: .4rem 0;
+    font-size: 2rem;
+    line-height: 2rem;
+    color: #000000;
+    
+  }
+  
+  .footer .box-container .box p span {
+    color:  #8f0950;
+  }
+  
+  .footer .box-container .box .email {
+    width: 100%;
+    border: 0.2rem solid rgb(0, 0, 0);
+    padding: 1.6rem 1.4rem;
+    font-size: 1.6rem;
+    color: #000000;
+    margin: 1rem 0;
+  }
+  
+  .footer .box-container .box .share {
+    margin-top: 2rem;
+  }
+  
+  .footer .box-container .box .share a {
+    height: 4.5rem;
+    width: 4.5rem;
+    line-height: 4.5rem;
+    font-size: 1.7rem;
+    background: rgb(0, 0, 0);
+    color: #fff;
+    margin-right: .3rem;
+    text-align: center;
+  }
+  
+  .footer .box-container .box .share a:hover {
+    background: #000000;
+  }
+  
+  .footer .credit {
+    font-size: 2rem;
+    text-transform: capitalize;
+    color: rgb(4, 4, 4);
+    margin-top: 3rem;
+    padding-top: 3rem;
+    border-top: 0.2rem solid rgb(9, 9, 9);
+    text-align: center;
+    
+  }
+  
+  .footer .credit span {
+    color:  #8f0950;
+  }
+</style>
+
+  <!--footer section end -->
+  

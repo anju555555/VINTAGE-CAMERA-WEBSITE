@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta http-equiv="X-UA-Compatible" content="IE=edge">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Complete Responsive Hardware Repair Service Website Design</title>
+
+   <!-- font awesome cdn link  -->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightgallery-js/1.4.0/css/lightgallery.min.css">
+
+   <!-- custom css file link  -->
+   <link rel="stylesheet" href="servicepage.css">
+   
+   
+</head>
+<body>
+ 
+<!-- header section starts  -->
+
+<header class="header">
+
+   
+   <nav class="navbar" style="height: 180px">
+
+      <img src="images/logo1.png" class="image_logo" alt="logo" style="width: 220px;">
+      <a href="" class="logo"> <i> Retro camera</i></a>
+
+
+      <div class="links">
+         <a href="index.html">home</a>
+         <a href="productpage.html">product</a>
+         <a href="historypage.html">History</a>
+         <a href="aboutus.html">about us</a>
+         <a href="repairpage.html">repair</a>
+         <a href="sign up page 2.html">Sign Up</a>
+      </div>
+
+      </div>
+
+      <div id="menu-btn" class="fa fa-bars"></div>
+
+   </nav>
+
+</header>
+
+<!-- header section end -->
+
+<!-- services css file start -->
+
+<html>
+    <head> <style type="text/css">
+        .services {
+            background: #f5f5f5;
+            background-image: url(images/serviceimage.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+          }
+          
+          .services .box-container {
+            display: -ms-grid;
+            display: grid;
+            -ms-grid-columns: (minmax(30rem, 1fr))[auto-fit];
+                grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+            gap: 2rem;
+          }
+          
+          .services .box-container .box {
+            text-align: center;
+            background: #fff;
+            border: 0.2rem solid #334;
+            -webkit-box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+                    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+            padding: 3rem 2rem;
+          }
+          
+          .services .box-container .box:hover {
+            background: #334;
+          }
+          
+          .services .box-container .box:hover h3 {
+            color: #fff;
+          }
+          
+          .services .box-container .box:hover p {
+            color: #fff;
+          }
+          
+          .services .box-container .box img {
+            height: 25rem;
+            margin-bottom: .5rem;
+          }
+          
+          .services .box-container .box h3 {
+            font-size: 2rem;
+            text-transform: capitalize;
+            color: #334;
+            padding: 1rem 0;
+          }
+          
+          .services .box-container .box p {
+            font-size: 1.5rem;
+            line-height: 2;
+            color: #777;
+          }   </style>
+          
+    </head>
+    
+    <!-- service css file end -->
+
+    <!-- service section start -->
+    <body>
+
+<section class="services" id="services">
+
+   <h1 class="heading"> Repair your <span>product !!</span> </h1>
+
+   <div class="box-container">
+
+      <div class="box">
+         <img src="images/service1.png" alt="">
+         <h3> Camera repair</h3>
+         <p> We repair, service and clean all photographic equipment, including vintage cameras and professional digital kits.</p>
+      </div>
+
+      <div class="box">
+         <img src="images/service2.png" alt="">
+         <h3>Camera Sensor Cleaning</h3>
+         <p> To keep your camera in the top condition its best to get your camera lenses cleaned
+             professionally to ensure your lens gets cleaned with the correct products.  </p>
+      </div>
+
+      <div class="box">
+         <img src="images/service3.png" alt="">
+         <h3> Analogue repair</h3>
+         <p> As we have been repairing cameras for almost 100 years, we have a large stock of spare parts for cameras from the last 100 years!</p>
+      </div>
+
+      <div class="box">
+         <img src="images/service4.png" alt="">
+         <h3>Specialist Technicians </h3>
+         <p> We have on-site technicians with over 40 years experience combined under their belt, no problem is too big or too small for our technicians. </p>
+      </div>
+
+      <div class="box">
+         <img src="images/service5.png" alt="">
+         <h3> Fast Tourist Service </h3>
+         <p> Here at Camera City we understand not everything goes to plan when you are on holiday,
+             so we offer a quick turn around service.</p>
+      </div>
+
+      <div class="box">
+         <img src="images/service6.png" alt="">
+         <h3> Lens Repair & Servicing </h3>
+         <p> We have on-site technicians with over 40 years experience combined under their belt, no problem is too big or too small for our technicians. </p>
+      </div>
+
+   </div>
+
+</section>
+    </body>
+</html>
+<!-- services section ends -->

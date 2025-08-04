@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta http-equiv="X-UA-Compatible" content="IE=edge">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Complete Responsive Hardware Repair Service Website Design</title>
+
+   <!-- font awesome cdn link  -->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightgallery-js/1.4.0/css/lightgallery.min.css">
+
+   <!-- custom css file link  -->
+   <link rel="stylesheet" href="signuppage.css">
+   
+
+
+
+   <!-- Javascript for validation of sign up page-->
+   <script language="Javascript">
+    function required()                                //Validates empty fields in the form.                          
+    {
+      var x = document.forms["myform"]["email"].value;  //Validates if 'email' field is empty.
+      if (x == "" || x==null)
+      {
+        alert("Please enter your e-mail!");
+        return false;
+      }
+      
+      var y=document.forms["myform"]["psw"].value;    //Validates if password field is empty.
+      if (y==null || y=="")
+      {
+        alert("Please enter your password!");
+        return false;
+      }
+
+      var z=document.forms["myform"]["psw-repeat"].value;      //Validates if repeat password field is empty.
+      if ( z==null || z=="")
+      {
+        alert("Please reset your password!");
+        return false;
+      }  
+      else                                             //Validates and shows pop-up message for successfully signing-up.
+      {
+       alert('You have succesfully signed up!.');     
+       return true; 
+       }            
+    }  
+    </script>
+</head>
+<body>
+ 
+<!-- header section starts  -->
+
+<header class="header">
+
+   
+   <nav class="navbar" style="height: 180px">
+
+      <img src="images/logo1.png" class="image_logo" alt="logo" style="width: 220px;">
+      <a href="" class="logo"> <i> Retro camera</i></a>
+
+
+      <div class="links">
+         <a href="index.html">home</a>
+         <a href="productpage.html">product</a>
+         <a href="historypage.html">History</a>
+         <a href="aboutus.html">about us</a>
+         <a href="repairpage.html">repair</a>
+         <a href="sign up page 2.html">Sign Up</a>
+      </div>
+
+      </div>
+
+      <div id="menu-btn" class="fa fa-bars"></div>
+
+   </nav>
+
+</header>
+
+</body>
+</html>
+
+<!-- header section end -->
+
+<!-- css file start -->
+     
+<html>
+<style>
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url(images/signupimage.png);
+    background-size:initial;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 1500px 900px;
+
+  }
+
+  * {
+    box-sizing: initial 100px;
+  }
+
+  input[type=text],
+  input[type=password] {
+    width: 100%;
+    padding: 12px 20px;
+    margin: 8px 0;
+    display: inline-block;
+    border: 1px solid #080808;
+    box-sizing: border-box;
+  }
+
+  input[type=text]:focus,
+  input[type=password]:focus {
+    background-color: #e8edefe5;
+    outline: none;
+  }
+
+
+  hr {
+    border: 1px solid #dbd6d6;
+    margin-bottom: 25px;
+  }
+
+  /* Set a style for all buttons */
+  button.cancelButtn {
+    background-color: rgb(39, 60, 137);
+    margin-right: 30px;
+    width: 200px;
+    height: 40px;
+    margin-top: 50px;
+    color: white;
+  }
+
+  button.signupBttn {
+    background-color: rgb(219, 52, 6);
+    margin-top: 50px;
+    width: 200px;
+    height: 40px;
+    color: rgb(255, 255, 255);
+
+  }
+
+  button.loginBttn {
+    background-color: rgb(219, 52, 6);
+    color: white;
+    padding: 14px 20px;
+    margin: 8px 0;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+  }
+
+  button.cancelbtnlogin {
+    width: 75px;
+    height: 30px;
+    color: white;
+    background-color: #f44336;
+  }
+
+  button:hover {
+    opacity: 1;
+  }
+
+  /* Add padding to container elements */
+  .container {
+    padding: 16px;
+
+  }
+
+  /* Clear floats */
+  div.clearfix {
+    display: flex;
+  }
+  /* Add styles to the form container */
+  .container {
+  background-color: #23232300
+  }
+
+  .clearfix::after {
+    content: "";
+    clear: both;
+    display: table;
+
+  }
+  
+  .imgcontainer {
+    text-align: center;
+    margin:var(300px);
+    position: relative;
+    background-color:  #23232300
+
+  }
+
+  img.avatar { 
+    width: 40%;
+    height: 40%;
+    border-radius: 50%;
+  }
+
+  /* Change styles for cancel button and signup button on extra small screens */
+  @media screen and (max-width: 300px) {
+
+    .cancelbtn,
+    .signupbtn {
+      width: 100%;
+    }
+  }
+
+  form.signupForm {
+
+    border: 2px solid  #f8faf8;
+    width: 500px;
+    margin-top: 5%;
+    margin-right: 50px;
+    background-color:  #2c2c2c97
+  
+  }
+
+  form.loginForm {
+    border: 2px solid #f3efef;
+    width: 500px;
+    margin-top: 5%;
+    background-color: #34353497
+  }
+  
+  main {
+    display: flex;
+    justify-content: center;
+    margin: auto;
+  }
+</style>
+
+<!-- css file end -->
+
+<!-- signup form start -->
+
+<body>
+
+  <main>
+    <form class="signupForm" action="/action.html" name="myform" onsubmit="return required()">
+      <div class="container">
+        <h1>Sign Up</h1>
+        <br>
+
+        <hr>
+
+        <label for="email"><b>Email</b></label>
+        <input type="text" placeholder="Enter Email" name="email">
+
+        <label for="psw"><b>Password</b></label>
+        <input type="password" placeholder="Enter Password" name="psw">
+
+        <label for="psw-repeat"><b>Repeat Password</b></label>
+        <input type="password" placeholder="Repeat Password" name="psw-repeat" >
+
+        <label>
+          <input type="checkbox" checked="checked" name="remember" style="margin-bottom:15px"> Remember me
+        </label>
+
+        <p>By creating an account you agree to our <a href="#" style="color:dodgerblue">Terms & Privacy</a>.</p>
+
+        <div class="clearfix">
+          <button class="cancelButtn" type="button" class="cancelbtn">Cancel</button>
+          <button class="signupBttn" type="submit" class="signupbtn" src="index.html">Sign Up</button>
+        </div>
+      </div>
+    </form>
+
+    <!-- signup form end -->
+
+
+    <!-- Login Form start  -->
+
+    <form class="loginForm" action="/action.html" method="post">
+      <div class="imgcontainer">
+        <img src="images/icon image.jpg" alt="Avatar" class="avatar">
+      </div>
+
+      <div class="container">
+        <label for="uname"><b>Username</b></label>
+        <input type="text" placeholder="Enter Username" name="uname" required>
+
+        <label for="psw"><b>Password</b></label>
+        <input type="password" placeholder="Enter Password" name="psw" required>
+
+        <button class=" loginBttn" type="submit">Login</button>
+        <label>
+          <input type="checkbox" checked="checked" name="remember"> Remember me
+        </label>
+      </div>
+
+      <div class="container">
+        <button type="button" onclick="document.getElementById('id01').style.display='none'" class="cancelbtnlogin">
+          Cancel</button>
+        <span class="psw">Forgot <a href="#">password?</a></span>
+      </div>
+    </form>
+  </main>
+
+</body>
+
+</html>
+     
+<!-- login form end -->

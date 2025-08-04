@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta http-equiv="X-UA-Compatible" content="IE=edge">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Complete Responsive Hardware Repair Service Website Design</title>
+
+   <!-- font awesome cdn link  -->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightgallery-js/1.4.0/css/lightgallery.min.css">
+
+   <!-- custom css file link  -->
+   <link rel="stylesheet" href="css/style.css">
+   
+   
+</head>
+<body>
+ 
+<!-- header section starts  -->
+
+<header class="header">
+
+   
+   <nav class="navbar" style="height: 180px">
+
+      <img src="images/logo1.png" class="image_logo" alt="logo" style="width: 220px;">
+      <a href="" class="logo"> <i> Retro camera</i></a>
+
+
+      <div class="links">
+         <a href="index.html">home</a>
+         <a href="productpage.html">product</a>
+         <a href="historypage.html">History</a>
+         <a href="aboutus.html">about us</a>
+         <a href="repairpage.html">repair</a>
+         <a href="sign up page 2.html">Sign Up</a>
+
+      </div>
+
+          
+
+      </div>
+
+      <div id="menu-btn" class="fa fa-bars"></div>
+
+   </nav>
+
+</header>
+
+<!-- header section ends -->
+
+<!-- home section starts  -->
+
+<section class="home" id="home">
+
+   <div class="image1">
+      <img src="images/home1.jpg" alt="">
+   </div>
+
+   <div class="content">
+      <h3> Quality Used Film Photography Camera </h3>
+      <p> "We make film photography accessible, enjoyable, and sustainable for today & tomorrow." </p>
+      <a href="productpage.html" class="btn"> shop now </a>
+   </div>
+
+</section>
+
+<!-- home section ends -->
+
+
+<!-- about section starts  -->
+
+<section class="about" id="about">
+
+   <div class="content">
+      <h3> Camera Repair Service - Analogue & Digital: </h3>
+      <p> We offer repair & service for most cameras and lenses. We specialise in repairs to classic manufacturers such as Hasselblad, Rollei, Leica, Nikon & Canon, as well as other analogue and some digital cameras. Sensor cleaning is available. Postal service can be arranged, please contact us for further details.</p>
+      <p></p>
+      <a href="repairpage.html" class="btn"> Use Service </a>
+   </div>
+
+   <div class="image">
+      <!-- <img src="images/about-img.svg" alt=""> -->
+      <img src="images/home2 (2).jpg" alt="">
+   </div>
+
+</section>
+
+<!-- about section ends -->
+
+
+
+<!-- gallery section starts  -->
+
+<section class="products" id="products">
+
+   <h1 class="heading"> our <span>gallery</span> </h1>
+
+   <div class="product-container">
+
+      <a class="box" href="images/gallery1.jpg"><img src="images/gallery1.jpg" alt=""></a>
+      <a class="box" href="images/gallery2.jpg"><img src="images/gallery2.jpg" alt=""></a>
+      <a class="box" href="images/gallery3.jpg"><img src="images/gallery3.jpg" alt=""></a>
+      <a class="box" href="images/gallery4.jpg"><img src="images/gallery4.jpg" alt=""></a>
+      <a class="box" href="images/gallery5.jpg"><img src="images/gallery5.jpg" alt=""></a>
+      <a class="box" href="images/gallery6.jpg"><img src="images/gallery6.jpg" alt=""></a>
+
+   </div>
+</section>
+
+<!-- gallery section ends -->
+
+
+
+<!-- contact section starts  -->
+
+<section class="contact" id="contact">
+
+   <h1 class="heading"> <span>contact</span> us </h1>
+
+   <div class="row">
+
+      <iframe class="map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15076.89592087332!2d72.8319697277345!3d19.14167056419224!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b63aceef0c69%3A0x2aa80cf2287dfa3b!2sJogeshwari%20West%2C%20Mumbai%2C%20Maharashtra%20400047!5e0!3m2!1sen!2sin!4v1641269162899!5m2!1sen!2sin" allowfullscreen="" loading="lazy"></iframe>
+
+      <form action="">
+         <h3>get in touch</h3>
+         <div class="inputBox">
+            <input type="text" placeholder="name">
+            <input type="email" placeholder="email">
+         </div>
+         <div class="inputBox">
+            <input type="number" placeholder="phone">
+            <input type="text" placeholder="subject">
+         </div>
+         <textarea name="" placeholder="message" id="" cols="30" rows="10"></textarea>
+         <input type="submit" value="send message" class="btn">
+      </form>
+
+   </div>
+
+</section>
+
+<!-- contact section ends -->
+
+<!-- footer section starts  -->
+<style>
+   body{background-image: url(images/homeimage.jpg);
+      background-repeat: no-repeat;
+      background-size: cover;
+}
+</style>
+ 
+<section class="footer">
+   
+   <div class="box-container">
+
+      <div class="box">
+         <h3>quick links</h3>
+         <a class="link" href="historypage.html"> <i class="fas fa-angle-right"></i> History</a>
+         <a class="link" href="aboutus.html"> <i class="fas fa-angle-right"></i> about us</a>
+         <a class="link" href="repairpage.html"> <i class="fas fa-angle-right"></i> repair </a>
+         <a class="link" href="productpage.html"> <i class="fas fa-angle-right"></i> product</a>
+         <a class="link" href="sign up page 2.html"> <i class="fas fa-angle-right"></i> sign up</a>
+      </div>
+
+      <div class="box">
+         <h3>opening hours</h3>
+         <p> <span>monday :</span> 10:00am  </p>
+         <p> <span>tuesday :</span> 11:00am  </p>
+         <p> <span>wednesday :</span> 10:00am  </p>
+         <p> <span>thursday :</span> 10:00am  </p>
+         <p> <span>friday :</span> 12:00am  </p>
+         <p> <span>saturday :</span> 10:00am  </p>
+         <p> <span>sunday :</span> closed </p>
+      </div>
+
+      <div class="box">
+         <h3>contact info</h3>
+         <a href="#" class="link"> <i class="fas fa-phone"></i> +123-456-7890 </a>
+         <a href="#" class="link"> <i class="fas fa-phone"></i> +111-222-3333 </a>
+         <a href="#" class="link"> <i class="fas fa-envelope"></i> shaikhanas@gmail.com </a>
+         <a href="#" class="link"> <i class="fas fa-map"></i> mumbai, india - 400104 </a>
+      </div>
+
+      <div class="box">
+         <h3>newsletter</h3>
+         <p>subscribe for latest updates</p>
+         <form action="">
+            <input type="email" name="" placeholder="enter your email" id="" class="email">
+            <input type="submit" value="subscribe" class="btn">
+         </form>
+         <div class="share">
+            <a href="#" class="fab fa-facebook-f"></a>
+            <a href="#" class="fab fa-twitter"></a>
+            <a href="#" class="fab fa-instagram"></a>
+            <a href="#" class="fab fa-linkedin"></a>
+         </div>
+      </div>
+
+   </div>
+
+   <div class="credit"> created by <span>mr. web designer</span> | Under contruction | </div>
+
+</section>
+
+<!-- footer section ends -->
+
+
+<!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/lightgallery-js/1.4.0/js/lightgallery.min.js"></script> -->
+
+<!-- custom js file link  -->
+<!-- <script src="js/script.js"></script> -->
+
+<!-- <script>
+   lightGallery(document.querySelector('.gallery .gallery-container'));
+</script> -->
+
+</body>
+</html>
